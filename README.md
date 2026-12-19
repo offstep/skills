@@ -40,7 +40,7 @@ After installing a skill, restart Codex to pick up new skills.
 
 ## Offstep experimental additions
 
-The following original Offstep skills are being developed alongside the maintained library in [offstep/open-assistant-skills](https://github.com/offstep/open-assistant-skills): agent-resource-governance, agent-evaluation-governance, prompt-injection-defense, and agent-incident-response. These entries are experimental and are not upstream OpenAI skills.
+The following original Offstep skills are being developed alongside the maintained library in [offstep/open-assistant-skills](https://github.com/offstep/open-assistant-skills): agent-resource-governance, agent-evaluation-governance, prompt-injection-defense, agent-incident-response, and agent-resilience-testing. These entries are experimental and are not upstream OpenAI skills.
 
 ## License
 
