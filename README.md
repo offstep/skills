@@ -38,6 +38,10 @@ $skill-installer install https://github.com/openai/skills/tree/main/skills/.expe
 
 After installing a skill, restart Codex to pick up new skills.
 
+## Offstep experimental additions
+
+The following original Offstep skills are being developed alongside the maintained library in [offstep/open-assistant-skills](https://github.com/offstep/open-assistant-skills): agent-resource-governance, agent-evaluation-governance, prompt-injection-defense, agent-incident-response, and agent-resilience-testing. These entries are experimental and are not upstream OpenAI skills.
+
 ## License
 
 The license of an individual skill can be found directly inside the skill's directory inside the `LICENSE.txt` file.
